@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeevitha N | Full-Stack Software Engineer</title>
+
+  <meta name="author" content="Jeevitha N">
+  <meta name="description"
+    content="Jeevitha N — Full-Stack Software Engineer specializing in Java, Spring Boot, Flutter, Angular, and MySQL. Building scalable, secure enterprise applications in logistics and healthcare.">
+  <meta name="keywords"
+    content="Jeevitha N, Full-Stack Engineer, Software Engineer, Java Developer, Spring Boot, Flutter, Angular, MySQL, REST API, Med-Tech, Logistics Software">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jeevitha N — Full-Stack Software Engineer">
+  <meta property="og:description"
+    content="Architecting scalable backend systems with Java & Spring Boot, building responsive frontends and mobile apps with Angular & Flutter.">
+  <meta property="og:image" itemprop="image" content="assets/img/jeevitha.png">
+  <meta property="og:url" content="#">
+  <meta property="og:site_name" content="Jeevitha N">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/img/jeevitha.png" type="image/png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- Background Parallax Glowing Orbs -->
+  <div class="bg-orbs-container">
+    <div class="bg-orb bg-orb-1" id="orb1"></div>
+    <div class="bg-orb bg-orb-2" id="orb2"></div>
+    <div class="bg-orb bg-orb-3" id="orb3"></div>
+  </div>
+
+  <!-- Interactive Canvas Background Grid -->
+  <canvas class="bg-canvas" id="bgCanvas"></canvas>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+    <div class="container">
+      <a href="#hero" class="nav-logo">Jeevitha<span>.</span></a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Language Switcher -->
+        <div class="lang-selector">
+          <button class="lang-btn" aria-label="Select Language">
+            EN <span class="arrow">▼</span>
+          </button>
+          <ul class="lang-dropdown">
+            <li><a class='active' href='#'>English</a></li>
+          </ul>
+        </div>
+
+        <div class="aesthetics-toggle-wrapper">
+          <button class="aesthetics-toggle" id="aestheticsToggle" aria-label="Toggle Minimal Mode" title="Toggle Minimal UI">
+            <!-- Sparkle icon (shown in Minimal Mode — click to enable animations) -->
+            <svg class="icon-advanced" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"></path>
+              <path d="M19 13l.75 2.25L22 16l-2.25.75L19 19l-.75-2.25L16 16l2.25-.75L19 13z"></path>
+            </svg>
+            <!-- Command icon (shown in Advanced Mode — click to go minimal) -->
+            <svg class="icon-minimal" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+              <path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3H6a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path>
+            </svg>
+          </button>
+          <!-- Default Visible Tooltip Badge -->
+          <div class="animation-default-tooltip" id="animationTooltip">
+            <span id="tooltipText">Click to turn off animation</span>
+            <div class="tooltip-arrow"></div>
+          </div>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle Dark/Light Mode">
+          <!-- Sun icon (shown in light mode) -->
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon icon (shown in dark mode) -->
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-grid-bg"></div>
+      <div class="container">
+        <div class="hero-content">
+          <!-- Status Badge -->
+          <div class="status-badge animate-on-scroll">
+            <span class="status-dot"></span>
+            Open to opportunities
+          </div>
+          <p class="hero-greeting">Hi, I'm</p>
+          <h1 class="hero-name"><span>Jeevitha N</span></h1>
+          <p class="hero-title">Full Stack Developer</p>
+          <p class="hero-bio">I am a Full Stack Developer with over 2 years of experience specializing in building scalable digital solutions for the <strong>healthcare</strong> and <strong>air cargo/logistics</strong> sectors. Hands-on expertise in Java, Spring Boot, Flutter, and Angular. <a href="#skills" class="skills-jump-link">Explore my skills &rarr;</a></p>
+
+          <div class="hero-socials">
+            <a href="https://github.com/Jeevitha2703" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                </path>
+              </svg>
+            </a>
+            <a href="https://linkedin.com/in/jeevithanagarajan" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="mailto:jeevithanagarajan03@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              Contact Me
+            </a>
+            <a href="#about" class="btn btn-outline">Learn More</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="hero-glow"></div>
+          <div class="hero-image-wrapper">
+            <img id="heroImage" src="assets/img/jeevitha.png" alt="Jeevitha N — Full Stack Developer">
+            <!-- Floating Badge -->
+            <div class="floating-badge">
+              <span class="badge-icon">⚡</span>
+              <div class="badge-text">
+                <span class="badge-title">Full Stack</span>
+                <span class="badge-subtitle">Java &amp; Flutter</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section-alt" id="about">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <span class="section-label">About</span>
+          <h2>Building resilient software that solves complex problems</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-3d-container animate-on-scroll" id="about3DContainer">
+            <!-- Static fallback grid for Minimal Mode -->
+            <div class="about-skills-static">
+              <span class="static-skill">☕ Java</span>
+              <span class="static-skill">🍃 Spring Boot</span>
+              <span class="static-skill">🅰️ Angular</span>
+              <span class="static-skill">⚡ Flutter</span>
+              <span class="static-skill">🔵 TypeScript</span>
+              <span class="static-skill">🐬 MySQL</span>
+              <span class="static-skill">🐍 Python</span>
+              <span class="static-skill">🚀 FastAPI</span>
+              <span class="static-skill">🔥 Firebase</span>
+              <span class="static-skill">🔌 REST APIs</span>
+            </div>
+            <!-- Three.js Canvas will be injected here -->
+          </div>
+          <div>
+            <p class="animate-on-scroll" style="margin-bottom: 32px; font-size: 1.05rem; line-height: 1.85;">
+              I am a Full Stack Developer with over 2 years of experience across two distinct domains: <strong>healthcare</strong> (digital therapeutics at CyberLiver) and <strong>air cargo/logistics</strong> (booking, tracking, and quotation platforms at E-CargoWare). I have hands-on expertise in architecting high-performance backends with Java, Spring Boot, and FastAPI, engineering fluid responsive frontends in Angular, and deploying cross-platform mobile apps with Flutter. I enjoy translating client requirements into scalable product features.
+            </p>
+            <div class="about-details-grid">
+              <div class="about-card animate-on-scroll animated-border-card">
+                <p class="about-card-label">Location</p>
+                <p class="about-card-value">Chennai, India</p>
+              </div>
+              <div class="about-card animate-on-scroll animated-border-card">
+                <p class="about-card-label">Education</p>
+                <p class="about-card-value">B.E. in Computer Science</p>
+              </div>
+              <div class="about-card animate-on-scroll animated-border-card">
+                <p class="about-card-label">Email</p>
+                <p class="about-card-value"><a href="mailto:jeevithanagarajan03@gmail.com">jeevithanagarajan03@gmail.com</a></p>
+              </div>
+              <div class="about-card animate-on-scroll animated-border-card">
+                <p class="about-card-label">Languages</p>
+                <p class="about-card-value">English, Tamil</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <span class="section-label">Experience</span>
+          <h2>Where I've worked</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- E-CargoWare -->
+          <div class="timeline-item animate-on-scroll">
+            <p class="timeline-company">E-CargoWare (Chennai, India)</p>
+            <h3 class="timeline-role">Full Stack Developer</h3>
+            <p class="timeline-date">Jan 2025 — Present</p>
+            <ul class="timeline-details">
+              <li>Develop and maintain web applications across the <strong>FR8 Suite</strong> (FR8Quote, FR8Manage, FR8Booking) supporting end-to-end shipment booking, tracking, quotation creation, and CIMP messaging between ground handlers and GSAs.</li>
+              <li>Designed and built a tenant-facing <strong>Invoicing module</strong> in FR8Manage that lets users view draft/proforma invoices generated per booking, create and upload finalized invoices, and email them directly to customers, streamlining the billing workflow.</li>
+              <li>Developed a <strong>shipment status tracking</strong> feature in FR8Booking, giving customers real-time visibility into shipment progress.</li>
+              <li>Built <strong>FR8Quote</strong>, a Gmail and Outlook plugin that converts booking-related emails into structured quotations using prompt-based automation, reducing manual quote-creation effort.</li>
+              <li>Enhanced FR8Manage (AngularJS) by developing new controllers, services, and shared Spring Boot REST APIs, supporting workflows used by 20+ enterprise customers.</li>
+              <li>Updated components and functionality in FR8Booking (Angular 16), supporting production deployment for 5 major clients.</li>
+              <li>Optimized system performance and data integration using Java, Spring Boot, and database migrations to support logistics and booking operations.</li>
+              <li>Leveraged Flutter InAppWebView and flavor configurations to build and deploy ~10 white-labeled APKs for local clients, and published the mobile app on the Google Play Store and Apple App Store for 3 major clients.</li>
+              <li>Gathered and fulfilled product requirements from 2 airline clients, leading the successful rollout of an upgraded application to 50+ agents in production.</li>
+            </ul>
+          </div>
+          <!-- CyberLiver -->
+          <div class="timeline-item animate-on-scroll">
+            <p class="timeline-company">CyberLiver (Chennai, India)</p>
+            <h3 class="timeline-role">Med-Tech Full Stack Engineer</h3>
+            <p class="timeline-date">Jan 2024 — Jan 2025</p>
+            <ul class="timeline-details">
+              <li>Developed and optimized full-stack applications using Java, Flutter, FastAPI, MySQL, Docker, and AWS for patient-centric digital therapeutics compliant with healthcare standards (Software as a Medical Device - SaMD).</li>
+              <li>Built the <strong>CyberLiver Healthkit Inventory Dashboard</strong>, streamlining creation, diagnosis, and assignment of healthkits to hospitals and improving inventory operations.</li>
+              <li>Built a summary dashboard to manage hospital data, site compliance, and therapy status, improving business oversight and clinician engagement.</li>
+              <li>Designed and implemented a <strong>Cognitive Behavioural Therapy (CBT)</strong> framework enabling structured mental health interventions.</li>
+              <li>Collaborated with agile, cross-functional teams to translate complex medical requirements into user-focused digital solutions.</li>
+            </ul>
+          </div>
+          <!-- Octanet -->
+          <div class="timeline-item animate-on-scroll">
+            <p class="timeline-company">Octanet</p>
+            <h3 class="timeline-role">Web Development Intern</h3>
+            <p class="timeline-date">Jul 2023 — Aug 2023</p>
+            <ul class="timeline-details">
+              <li>Developed responsive, user-friendly websites using HTML, CSS, and JavaScript, and integrated backend frameworks for seamless functionality.</li>
+              <li>Optimized web performance and user experience across projects.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section-alt" id="skills">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <span class="section-label">Skills</span>
+          <h2>Technologies I work with</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group animate-on-scroll">
+            <h4 class="skill-group-title">Languages</h4>
+            <div class="skill-chips">
+              <span class="skill-chip">Java</span>
+              <span class="skill-chip">Dart</span>
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">JavaScript</span>
+              <span class="skill-chip">C++</span>
+            </div>
+          </div>
+          <div class="skill-group animate-on-scroll">
+            <h4 class="skill-group-title">Frameworks &amp; Libraries</h4>
+            <div class="skill-chips">
+              <span class="skill-chip">Spring Boot</span>
+              <span class="skill-chip">Flutter</span>
+              <span class="skill-chip">AngularJS</span>
+              <span class="skill-chip">FastAPI</span>
+            </div>
+          </div>
+          <div class="skill-group animate-on-scroll">
+            <h4 class="skill-group-title">Core Competencies</h4>
+            <div class="skill-chips">
+              <span class="skill-chip">REST API Development</span>
+              <span class="skill-chip">Front-End Development</span>
+              <span class="skill-chip">Mobile App Development</span>
+              <span class="skill-chip">Database Migrations</span>
+              <span class="skill-chip">System Integration</span>
+              <span class="skill-chip">QA Testing</span>
+              <span class="skill-chip">OOP Design</span>
+              <span class="skill-chip">Requirements Analysis</span>
+            </div>
+          </div>
+          <div class="skill-group animate-on-scroll">
+            <h4 class="skill-group-title">Tools &amp; Platforms</h4>
+            <div class="skill-chips">
+              <span class="skill-chip">Git / Bitbucket</span>
+              <span class="skill-chip">Jira &amp; Confluence</span>
+              <span class="skill-chip">Postman</span>
+              <span class="skill-chip">Firebase</span>
+              <span class="skill-chip">MySQL</span>
+              <span class="skill-chip">Metabase</span>
+              <span class="skill-chip">PostgreSQL</span>
+              <span class="skill-chip">Agile</span>
+              <span class="skill-chip">Cross-team Collaboration</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <span class="section-label">Projects</span>
+          <h2>Featured Works</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Workplace Project 1: Air Cargo & Logistics -->
+          <div class="project-card animate-on-scroll animated-border-card">
+            <div>
+              <div class="project-header-row">
+                <span class="project-category-badge">✈️ Air Cargo &amp; Logistics</span>
+                <span class="project-company-name">E-CargoWare</span>
+              </div>
+              <h3 class="project-title">Enterprise Cargo Management &amp; Quotation Automation Platform</h3>
+              
+              <div class="project-metrics-row">
+                <span class="metric-pill">20+ Enterprise Clients</span>
+                <span class="metric-pill">50+ Active Production Agents</span>
+                <span class="metric-pill">Play Store &amp; App Store Deployed</span>
+              </div>
+
+              <ul class="project-concepts-list">
+                <li><strong>Tenant Billing &amp; Invoicing:</strong> Engineered tenant-facing invoice module supporting draft/proforma viewing, final invoice generation, file uploads, and automated email distribution per booking.</li>
+                <li><strong>Real-Time Shipment Tracking:</strong> Built customer-facing shipment status tracking feature providing live visibility into end-to-end freight progress.</li>
+                <li><strong>AI Email-to-Quotation Automation:</strong> Developed Gmail &amp; Outlook extensions converting unstructured booking emails into structured quotations using prompt-based automation.</li>
+                <li><strong>Multi-Client Mobile Suite:</strong> Leveraged Flutter WebViews and flavor configurations to build and deploy ~10 white-labeled APKs and official mobile apps across iOS App Store and Google Play Store.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="project-tech-tags">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">AngularJS</span>
+                <span class="tech-tag">Flutter</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">REST APIs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Workplace Project 2: Med-Tech Healthcare Suite -->
+          <div class="project-card animate-on-scroll animated-border-card">
+            <div>
+              <div class="project-header-row">
+                <span class="project-category-badge">⚕️ Med-Tech &amp; Healthcare</span>
+                <span class="project-company-name">CyberLiver</span>
+              </div>
+              <h3 class="project-title">Digital Therapeutics &amp; Medical Inventory Platform</h3>
+              
+              <div class="project-metrics-row">
+                <span class="metric-pill">SaMD Regulatory Compliant</span>
+                <span class="metric-pill">Hospital-Wide Inventory Systems</span>
+                <span class="metric-pill">Digital Therapeutics</span>
+              </div>
+
+              <ul class="project-concepts-list">
+                <li><strong>Healthkit Inventory Management:</strong> Built centralized inventory dashboard streamlining hospital creation, diagnosis workflow, and assignment of healthkits to partner hospitals.</li>
+                <li><strong>Clinical &amp; Hospital Analytics:</strong> Engineered executive summary dashboards managing hospital data, site compliance metrics, and therapy status for clinician oversight.</li>
+                <li><strong>Digital CBT Intervention Framework:</strong> Designed and implemented structured Cognitive Behavioural Therapy (CBT) modules for patient-centric digital mental health interventions.</li>
+                <li><strong>Healthcare Standards Compliance:</strong> Developed scalable full-stack applications strictly adhering to Software as a Medical Device (SaMD) regulatory standards.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="project-tech-tags">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Flutter</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">SaMD</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Personal / Side Project 1 -->
+          <div class="project-card animate-on-scroll animated-border-card">
+            <div>
+              <div class="project-header-row">
+                <span class="project-category-badge">📱 Mobile Application</span>
+                <span class="project-company-name">Personal Project</span>
+              </div>
+              <h3 class="project-title">Seamless Shopping Mobile App</h3>
+
+              <div class="project-metrics-row">
+                <span class="metric-pill">Queue-Free Retail</span>
+                <span class="metric-pill">QR Scanning</span>
+              </div>
+
+              <ul class="project-concepts-list">
+                <li><strong>Self-Checkout Architecture:</strong> Built a queue-free mobile shopping experience with real-time product availability and automated QR code scanning.</li>
+                <li><strong>Payment Integration:</strong> Integrated Razorpay digital payment processing for instant and secure checkout.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="project-tech-tags">
+                <span class="tech-tag">Flutter</span>
+                <span class="tech-tag">Razorpay</span>
+                <span class="tech-tag">Figma</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Academic Project 2 -->
+          <div class="project-card animate-on-scroll animated-border-card">
+            <div>
+              <div class="project-header-row">
+                <span class="project-category-badge">🧠 Deep Learning &amp; AI</span>
+                <span class="project-company-name">Academic Project</span>
+              </div>
+              <h3 class="project-title">DERMA Skin Infection Detector</h3>
+
+              <div class="project-metrics-row">
+                <span class="metric-pill">Computer Vision</span>
+                <span class="metric-pill">MobileNet Architecture</span>
+              </div>
+
+              <ul class="project-concepts-list">
+                <li><strong>AI Diagnostic Model:</strong> Developed a web application using deep learning (Convolutional Neural Networks with MobileNet architecture) to analyze skin infection images.</li>
+                <li><strong>Real-Time Analysis:</strong> Engineered an intuitive Flask interface for user image uploads and instant diagnostic feedback.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="project-tech-tags">
+                <span class="tech-tag">Flask</span>
+                <span class="tech-tag">CNN</span>
+                <span class="tech-tag">MobileNet</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <span class="section-label">Education</span>
+          <h2>Academic background</h2>
+        </div>
+
+        <div class="education-grid">
+          <div class="education-card animate-on-scroll animated-border-card">
+            <h3 class="education-institution">Agni College of Technology, Chennai</h3>
+            <p class="education-degree">B.E. in Computer Science &amp; Engineering</p>
+            <div class="education-meta">
+              <span>Oct 2020 — Jul 2024</span>
+              <span class="gpa">CGPA: 8.865</span>
+            </div>
+          </div>
+          <div class="education-card animate-on-scroll animated-border-card">
+            <h3 class="education-institution">Zion Matriculation, Chennai</h3>
+            <p class="education-degree">Higher Secondary Education (XII)</p>
+            <div class="education-meta">
+              <span>2018 — 2020</span>
+              <span class="gpa">Score: 87.5%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP & OUTREACH -->
+    <section class="section-alt" id="outreach">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <span class="section-label">Outreach</span>
+          <h2>Community Leadership &amp; Initiatives</h2>
+        </div>
+
+        <div class="projects-grid" style="grid-template-columns: 1fr;">
+          <div class="project-card animate-on-scroll animated-border-card">
+            <div>
+              <div class="project-header-row">
+                <span class="project-category-badge">🌐 Web3 &amp; Blockchain Outreach</span>
+                <span class="project-company-name">Information Data Systems Inc. (IDS)</span>
+              </div>
+              <h3 class="project-title">Campus Ambassador — Bharat Blockchain Network (BBN)</h3>
+              
+              <div class="project-metrics-row">
+                <span class="metric-pill">Information Data Systems Inc. (IDS)</span>
+                <span class="metric-pill">Campus Leadership</span>
+                <span class="metric-pill">Web3 &amp; Tech Community</span>
+              </div>
+
+              <p style="font-size: 0.95rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 18px;">
+                <strong>About Bharat Blockchain Network (BBN):</strong> BBN is India's premier academic permissioned blockchain network powered by Information Data Systems Inc. (IDS). It is built to revolutionize digital credentialing, foster Web3 research, and create an interoperable blockchain infrastructure across academic institutions in India.
+              </p>
+
+              <ul class="project-concepts-list">
+                <li><strong>Campus Advocacy &amp; Promotion:</strong> Represented BBN and IDS on campus to drive awareness about blockchain technology, Web3 fundamentals, and decentralized applications among engineering students.</li>
+                <li><strong>Program &amp; Event Execution:</strong> Planned, organized, and conducted technical workshops, webinars, and awareness drives to introduce peer developers to blockchain tools and use cases.</li>
+                <li><strong>Community &amp; Skill Development:</strong> Encouraged active student participation in national Web3 hackathons, developer initiatives, and technical bootcamps.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="project-tech-tags">
+                <span class="tech-tag">Bharat Blockchain Network</span>
+                <span class="tech-tag">Information Data Systems (IDS)</span>
+                <span class="tech-tag">Web3 Education</span>
+                <span class="tech-tag">Event Management</span>
+                <span class="tech-tag">Community Leadership</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <span class="section-label">Contact</span>
+          <h2>Let's work together</h2>
+          <p>Reach out for collaborations, recruitment, or to simply connect. I'd love to hear from you.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info animate-on-scroll">
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-item-label">Email</p>
+                <p class="contact-item-value"><a href="mailto:jeevithanagarajan03@gmail.com">jeevithanagarajan03@gmail.com</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                  </path>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-item-label">GitHub</p>
+                <p class="contact-item-value"><a href="https://github.com/Jeevitha2703" target="_blank"
+                    rel="noopener">github.com/Jeevitha2703</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-item-label">LinkedIn</p>
+                <p class="contact-item-value"><a href="https://linkedin.com/in/jeevithanagarajan" target="_blank"
+                    rel="noopener">linkedin.com/in/jeevithanagarajan</a></p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form animate-on-scroll" method="POST" action="https://formsubmit.co/jeevithanagarajan03@gmail.com">
+            <!-- FormSubmit Email Service Configuration -->
+            <input type="hidden" name="_subject" value="New Portfolio Message from Jeevitha N Website">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+
+            <input class="form-input" type="text" name="name" placeholder="Your name" required>
+            <input class="form-input" type="email" name="email" placeholder="Your email" required>
+            <textarea class="form-textarea" name="message" placeholder="Your message" rows="5" required></textarea>
+            <button type="submit" class="btn btn-primary">
+              Send Message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Jeevitha N. Crafted with precision.</p>
+      <p style="font-size: 0.85rem; margin-top: 10px; opacity: 0.7; font-weight: 500;">
+        Designed &amp; developed with the help of Antigravity.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Auto Scroll Mobile Widget -->
+  <div class="auto-scroll-widget" id="autoScrollWidget">
+    <!-- Left: Theme Toggle (Mobile) -->
+    <button class="scroll-btn mobile-theme-toggle" id="mobileThemeToggle" aria-label="Toggle Theme">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="5"></circle>
+        <line x1="12" y1="1" x2="12" y2="3"></line>
+        <line x1="12" y1="21" x2="12" y2="23"></line>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+        <line x1="1" y1="12" x2="3" y2="12"></line>
+        <line x1="21" y1="12" x2="23" y2="12"></line>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+        <line x1="18.36" y1="4.22" x2="19.78" y2="5.64"></line>
+      </svg>
+    </button>
+
+    <button class="scroll-btn toggle-scroll" id="toggleScrollBtn" aria-label="Play/Pause Auto Scroll">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+      </svg>
+    </button>
+    <div class="scroll-speeds" id="scrollSpeeds">
+      <button class="scroll-btn speed-btn active" data-speed="1">1x</button>
+      <button class="scroll-btn speed-btn" data-speed="2">2x</button>
+      <button class="scroll-btn speed-btn" data-speed="3">3x</button>
+    </div>
+    <button class="scroll-btn min-max-btn" id="minMaxBtn" aria-label="Minimize/Maximize">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="5" y1="12" x2="19" y2="12"></line>
+      </svg>
+    </button>
+
+    <!-- Right: Animation Toggle (Mobile) -->
+    <button class="scroll-btn mobile-aesthetics-toggle" id="mobileAestheticsToggle" aria-label="Toggle Animations">
+      <svg class="mob-icon-advanced" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"></path>
+        <path d="M19 13l.75 2.25L22 16l-2.25.75L19 19l-.75-2.25L16 16l2.25-.75L19 13z"></path>
+      </svg>
+      <svg class="mob-icon-minimal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+        <path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3H6a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Scroll to Top Button (All Devices) -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to Top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Script -->
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
