@@ -644,8 +644,9 @@
     isThreeInitialized = true;
 
     const skills = [
-      'Java', 'Spring Boot', 'Angular 16', 'Flutter', 'FastAPI',
-      'MySQL', 'Python', 'Dart', 'Firebase', 'TypeScript', 'REST APIs', 'Git'
+      'Java', 'Spring Boot', 'Angular', 'Flutter', 'FastAPI',
+      'MySQL', 'Python', 'Dart', 'Firebase', 'TypeScript',
+      'Jenkins', 'CI/CD', 'REST APIs', 'Git', 'PostgreSQL'
     ];
 
     let scene, camera, renderer, group, clock;
